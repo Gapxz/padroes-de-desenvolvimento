@@ -1,6 +1,6 @@
-# Guia de ensaio · Gustavo Souza
+# Guia de ensaio · Gustavo Souza Schroder
 
-Reserve cerca de **1 minuto e 40 segundos** para sua parte. O professor aceitou **5 minutos para o grupo**, conforme a orientação repassada por Gustavo. Use as pistas abaixo no ensaio. Na apresentação, conte a história de memória, guiado pelas imagens.
+Reserve cerca de **1 minuto e 40 segundos** para sua parte. O professor aceitou **5 minutos para o grupo**, conforme a orientação repassada por Gustavo Souza Schroder. Use as pistas abaixo no ensaio. Na apresentação, conte a história de memória, guiado pelas imagens.
 
 | Slide | Cena | Palavra na tela | Pista para a fala | Tempo |
 | --- | --- | --- | --- | ---: |
@@ -28,6 +28,6 @@ Depois do slide 4, teste a história com alguém de fora da área. Pergunte por 
 
 ## Integração com o grupo
 
-1. Junte as seis cenas de Gustavo ao PDF do grupo mantendo a ordem. Preserve o nome Prototype apenas na quinta cena desta história.
-2. Use um único slide de créditos no fim. O PDF desta parte reúne Alessandro Carvalho, Alexandre Souza, Gustavo Souza e o endereço do repositório.
+1. Junte as seis cenas de Gustavo Souza Schroder ao PDF do grupo mantendo a ordem. Preserve o nome Prototype apenas na quinta cena desta história.
+2. Use um único slide de créditos no fim. O PDF desta parte reúne Alessandro Carvalho, Alexandre Souza, Gustavo Souza Schroder e o endereço do repositório.
 3. Incorpore o conteúdo do README e mantenha a pasta `imagens/` com os créditos e arquivos citados. Ensaie as transições e cronometre o tempo do grupo inteiro.

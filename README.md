@@ -2,7 +2,7 @@
 
 **Engenharia de Software II (ADS3N26-2) · Gustavo Souza Schroder · Prototype**
 
-Este material cobre a parte de Gustavo no trabalho em grupo com Alessandro Carvalho e Alexandre Souza. O grupo escolheu Singleton, Prototype e Builder. A apresentação de Prototype está em [Slides_Prototype.pdf](Slides_Prototype.pdf). O [guia de ensaio](Ensaio.md) acompanha as seis cenas e prepara para as perguntas.
+Este material cobre a parte de Gustavo Souza Schroder no trabalho em grupo com Alessandro Carvalho e Alexandre Souza. O grupo escolheu Singleton, Prototype e Builder. A apresentação de Prototype está em [Slides_Prototype.pdf](Slides_Prototype.pdf). O [guia de ensaio](Ensaio.md) acompanha as seis cenas e prepara para as perguntas.
 
 ## 1. Personagem e cenário
 
