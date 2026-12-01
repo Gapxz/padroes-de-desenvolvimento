@@ -2,7 +2,7 @@
 
 **Engenharia de Software II (ADS3N26-2) · Alexandre Souza Schroder · Builder**
 
-Esta é a parte de Builder no trabalho em grupo sobre padrões de desenvolvimento. A [apresentação em PDF](Slides_Builder.pdf) acompanha a história em seis cenas. O [guia de ensaio](Ensaio.md) traz as falas e perguntas para a apresentação.
+Esta é a parte de Builder no trabalho em grupo sobre padrões de desenvolvimento. A [apresentação em PDF](Slides_Builder.pdf) acompanha a história em seis cenas.
 
 ## 1. Personagem e cenário
 
